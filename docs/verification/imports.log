@@ -1,0 +1,24 @@
+Imports resolve and the common core is closed
+module	with_transitive_imports	from_core
+Challenge	1	0
+Dyson.Statement	1	0
+Dyson.Core	809	809
+Dyson.Core.Dilute.Positive	160	160
+Dyson.Core.MeasureSpin.Concentration	222	222
+Dyson.Core.Layers.Radius	315	315
+Dyson.Core.Mass.Tail	359	359
+Dyson.Core.Sizing.Limit	485	485
+Dyson.Core.OrbitLaw.Holes	561	561
+Dyson.Core.Labels.Moving	569	569
+Dyson.Core.Escape.Identification	788	788
+Dyson.Bloch.Magnet	239	162
+Dyson.Scattering.TwoTag	20	1
+Dyson.Scattering.Interval	12	0
+Dyson.Thermal.Coefficients	17	0
+Dyson.Stiff.Physical	1268	798
+Dyson.Agreement.Process	813	809
+Dyson.Agreement.Series	1288	809
+Solution	1291	809
+Audit	1292	809
+Formula prefix shared by Challenge and Dyson.Statement True
+Challenge imports ['Mathlib'] and is imported by []

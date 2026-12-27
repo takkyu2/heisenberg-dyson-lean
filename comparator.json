@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Heisenberg.exchange_clocks",
+    "Heisenberg.spontaneous_order",
+    "Heisenberg.stationary_clocks",
+    "Heisenberg.winding_limit",
+    "Heisenberg.bloch_law",
+    "Heisenberg.two_tag_scattering",
+    "Heisenberg.dyson_stiffness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

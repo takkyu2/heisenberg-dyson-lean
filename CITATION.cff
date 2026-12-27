@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "The Simple-Cubic Spin-1/2 Heisenberg Ferromagnet: From Bloch's Law to Dyson's Two-Magnon Scattering Factor in the Static Spin Stiffness"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/heisenberg-dyson-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Heisenberg ferromagnet
+  - spontaneous magnetization
+  - Bloch T^(3/2) law
+  - spin stiffness
+  - Dyson spin-wave scattering
+  - random interchange process
+  - simple cubic lattice

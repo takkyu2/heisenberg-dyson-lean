@@ -1,0 +1,727 @@
+con-ron ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+/opt/palomar/bin/con-ron --jobs=2 --verified
+Sandbox bubblewrap 0.12.0
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Heisenberg.exchange_clocks, Heisenberg.spontaneous_order, Heisenberg.stationary_clocks, Heisenberg.winding_limit, Heisenberg.bloch_law, Heisenberg.two_tag_scattering, Heisenberg.dyson_stiffness, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [18330/20832] Replayed Dyson.Core.PortsMix.Fields
+info: Dyson/Core/PortsMix/Fields.lean:47:56: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Dyson/Core/PortsMix/Fields.lean:47:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/PortsMix/Fields.lean:47:52: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18334/20832] Replayed Dyson.Core.PortsMix.Decouple
+warning: Dyson/Core/PortsMix/Decouple.lean:96:37: This simp argument is unused:
+  inter_subset_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [obs, tests, mem_powersetCard, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18338/20832] Replayed Dyson.Core.PortsMix.Toll
+warning: Dyson/Core/PortsMix/Toll.lean:54:36: This simp argument is unused:
+  hx'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_insert, mem_erase, hx'', h.free hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18352/20832] Replayed Dyson.Core.Switches.Panel
+warning: Dyson/Core/Switches/Panel.lean:100:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [r, hi]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18362/20832] Replayed Dyson.Core.Switches.Influence
+warning: Dyson/Core/Switches/Influence.lean:40:18: This simp argument is unused:
+  ← Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ite_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18364/20832] Replayed Dyson.Core.Switches.Move
+warning: Dyson/Core/Switches/Move.lean:54:39: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18366/20832] Replayed Dyson.Core.Switches.Disintegrate
+warning: Dyson/Core/Switches/Disintegrate.lean:76:6: Unused tactic linter: `dsimp only` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18372/20832] Replayed Dyson.Core.Switches.Moments
+warning: Dyson/Core/Switches/Moments.lean:70:45: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18374/20832] Replayed Dyson.Core.Switches.Concentrate
+warning: Dyson/Core/Switches/Concentrate.lean:56:35: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dyson/Core/Switches/Concentrate.lean:56:35: Unused tactic linter: `linarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dyson/Core/Switches/Concentrate.lean:57:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dyson/Core/Switches/Concentrate.lean:62:19: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dyson/Core/Switches/Concentrate.lean:62:71: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dyson/Core/Switches/Concentrate.lean:107:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Switches/Concentrate.lean:107:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18456/20832] Replayed Dyson.Core.Geometry.Routes
+warning: Dyson/Core/Geometry/Routes.lean:98:34: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18470/20832] Replayed Dyson.Core.Geometry.Dyadic
+warning: Dyson/Core/Geometry/Dyadic.lean:45:6: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18514/20832] Replayed Dyson.Core.Pass.Source
+warning: Dyson/Core/Pass/Source.lean:61:0: automatically included section variable(s) unused in theorem `Dyson.Core.Pass.Sparse_overlap`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/Pass/Source.lean:64:0: automatically included section variable(s) unused in theorem `Dyson.Core.Pass.single_overlap`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/Pass/Source.lean:72:0: automatically included section variable(s) unused in theorem `Dyson.Core.Pass.Overlap.start`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18584/20832] Replayed Dyson.Core.FreeEnergy.Tensor
+warning: Dyson/Core/FreeEnergy/Tensor.lean:58:65: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [left_apply, h, Ne.symm, ha.apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18614/20832] Replayed Dyson.Core.FreeEnergy.Product
+warning: Dyson/Core/FreeEnergy/Product.lean:15:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.trace_real`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/FreeEnergy/Product.lean:37:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.kron_h`:
+  [Fintype α]
+  [Fintype ι]
+  [DecidableEq α]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype ι] [DecidableEq α] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18616/20832] Replayed Dyson.Core.FreeEnergy.Diagonal
+warning: Dyson/Core/FreeEnergy/Diagonal.lean:15:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.rd_sum`:
+  [Fintype α]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/FreeEnergy/Diagonal.lean:19:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.rd_scale`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/FreeEnergy/Diagonal.lean:23:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.rd_minus`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/FreeEnergy/Diagonal.lean:27:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.change_sum`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/FreeEnergy/Diagonal.lean:40:0: automatically included section variable(s) unused in theorem `Dyson.Core.FreeEnergy.rd_kron`:
+  [Fintype α]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18628/20832] Replayed Dyson.Core.Rigidity.Log
+warning: Dyson/Core/Rigidity/Log.lean:34:19: Variable name `h₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18712/20832] Replayed Dyson.Collision.Dipole
+warning: Dyson/Collision/Dipole.lean:47:41: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst_neg, Int.cast_neg, show e₂.1 = 0 from rfl, show e₃.1 = 0 from rfl, Int.cast_zero,
+    mul_zero, zero_mul, ite_self, add_zero, meet, ← sub_eq_add_neg, sub_neg_eq_add] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dyson/Collision/Dipole.lean:49:24: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst_neg, Int.cast_neg, neg_neg, show e₂.1 = 0 from rfl, show e₃.1 = 0 from rfl, Int.cast_zero,
+    mul_zero, zero_mul, ite_self, meet, ← sub_eq_add_neg, sub_neg_eq_add] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18730/20832] Replayed Dyson.Bloch.Gibbs
+warning: Dyson/Bloch/Gibbs.lean:30:33: This simp argument is unused:
+  ← Complex.ofReal_exp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rd, trace]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18750/20832] Replayed Dyson.Bloch.Near
+warning: Dyson/Bloch/Near.lean:58:0: automatically included section variable(s) unused in theorem `Dyson.Bloch.near_tip`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18760/20832] Replayed Dyson.Core.Ports.Push
+warning: Dyson/Core/Ports/Push.lean:100:0: automatically included section variable(s) unused in theorem `Dyson.Core.Ports.map_seen`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18766/20832] Replayed Dyson.Core.Pin.Exclude
+warning: Dyson/Core/Pin/Exclude.lean:64:0: automatically included section variable(s) unused in theorem `Dyson.Core.Pin.candidate_extra`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18846/20832] Replayed Dyson.Core.Bridge.Premium
+warning: Dyson/Core/Bridge/Premium.lean:55:43: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18878/20832] Replayed Dyson.Core.Bridge.Anchor
+warning: Dyson/Core/Bridge/Anchor.lean:34:0: automatically included section variable(s) unused in theorem `Dyson.Core.Bridge.shift_walk`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18882/20832] Replayed Dyson.Core.Bridge.Buffer
+warning: Dyson/Core/Bridge/Buffer.lean:77:0: automatically included section variable(s) unused in theorem `Dyson.Core.Bridge.excursion_pos`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18888/20832] Replayed Dyson.Core.Bridge.Fund
+warning: Dyson/Core/Bridge/Fund.lean:40:0: automatically included section variable(s) unused in theorem `Dyson.Core.Bridge.fund_bound`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/Bridge/Fund.lean:59:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dyson/Core/Bridge/Fund.lean:59:2: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dyson/Core/Bridge/Fund.lean:59:6: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18894/20832] Replayed Dyson.Core.Bridge.Run
+warning: Dyson/Core/Bridge/Run.lean:97:0: automatically included section variable(s) unused in theorem `Dyson.Core.Bridge.fault_nonneg`:
+  [Fintype Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18938/20832] Replayed Dyson.Core.Packing.Grid
+warning: Dyson/Core/Packing/Grid.lean:24:0: automatically included section variable(s) unused in theorem `Dyson.Core.Packing.grid_inj`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18946/20832] Replayed Dyson.Core.Windows.Axis
+warning: Dyson/Core/Windows/Axis.lean:52:71: This simp argument is unused:
+  diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.star_apply, sz, eq_comm, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18962/20832] Replayed Dyson.Core.Windows.Dual
+warning: Dyson/Core/Windows/Dual.lean:36:0: automatically included section variable(s) unused in theorem `Dyson.Core.Windows.approx`:
+  [NeZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18990/20832] Replayed Dyson.Core.Cross.Frame
+warning: Dyson/Core/Cross/Frame.lean:39:0: automatically included section variable(s) unused in theorem `Dyson.Core.Cross.delta_bound`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/Cross/Frame.lean:44:0: automatically included section variable(s) unused in theorem `Dyson.Core.Cross.cell_delta`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18998/20832] Replayed Dyson.Core.Cross.Entry
+warning: Dyson/Core/Cross/Entry.lean:36:23: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19010/20832] Replayed Dyson.Core.Replicas.Pressure
+warning: Dyson/Core/Replicas/Pressure.lean:7:27: Ambiguous namespace `Cross`: it is interpreted as `_root_.Dyson.Core.Cross` because this `open` occurs inside `namespace Dyson.Core.Replicas`, while `_root_.Cross` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Dyson.Core.Cross`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+⚠ [19012/20832] Replayed Dyson.Core.Replicas.Mirror
+warning: Dyson/Core/Replicas/Mirror.lean:83:28: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_ofNat, one_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dyson/Core/Replicas/Mirror.lean:89:28: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_ofNat, one_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19018/20832] Replayed Dyson.Core.Layers.Sample
+warning: Dyson/Core/Layers/Sample.lean:24:0: automatically included section variable(s) unused in theorem `Dyson.Core.Layers.kick_tensor`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dyson/Core/Layers/Sample.lean:30:0: automatically included section variable(s) unused in theorem `Dyson.Core.Layers.kick_fixed`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19020/20832] Replayed Dyson.Core.Layers.Even
+warning: Dyson/Core/Layers/Even.lean:69:0: automatically included section variable(s) unused in theorem `Dyson.Core.Layers.expansion_zero`:
+  [CompleteSpace A]
+  [NormedAlgebra ℚ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] [NormedAlgebra ℚ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19026/20832] Replayed Dyson.Core.Layers.Uniform
+warning: Dyson/Core/Layers/Uniform.lean:36:0: automatically included section variable(s) unused in theorem `Dyson.Core.Layers.gen_eval`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19036/20832] Replayed Dyson.Core.Layers.Adjust
+warning: Dyson/Core/Layers/Adjust.lean:53:0: automatically included section variable(s) unused in theorem `Dyson.Core.Layers.adj_upper`:
+  [NeZero B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19042/20832] Replayed Dyson.Core.Layers.Fit
+warning: Dyson/Core/Layers/Fit.lean:45:5: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dyson/Core/Layers/Fit.lean:45:18: Variable name `hy'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19044/20832] Replayed Dyson.Core.Replicas.Slice
+warning: Dyson/Core/Replicas/Slice.lean:48:14: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19146/20832] Replayed Dyson.Core.Arc.Coin
+warning: Dyson/Core/Arc/Coin.lean:83:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Arc/Coin.lean:83:41: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19160/20832] Replayed Dyson.Core.Diamagnetic.Torus
+warning: Dyson/Core/Diamagnetic/Torus.lean:61:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Diamagnetic/Torus.lean:61:2: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19184/20832] Replayed Dyson.Core.Revelation.Spin
+warning: Dyson/Core/Revelation/Spin.lean:29:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Revelation/Spin.lean:29:32: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19198/20832] Replayed Dyson.Core.Revelation.Ratio
+warning: Dyson/Core/Revelation/Ratio.lean:26:12: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Dyson/Core/Revelation/Ratio.lean:31:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [19270/20832] Replayed Dyson.Core.Window.Rate
+warning: Dyson/Core/Window/Rate.lean:43:32: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19300/20832] Replayed Dyson.Core.Thinning.Internal
+warning: Dyson/Core/Thinning/Internal.lean:64:4: Unused tactic linter: `unfold Window.swap at hu` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dyson/Core/Thinning/Internal.lean:93:24: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19318/20832] Replayed Dyson.Core.Mass.Upper
+warning: Dyson/Core/Mass/Upper.lean:31:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [19322/20832] Replayed Dyson.Core.Mass.Lower
+warning: Dyson/Core/Mass/Lower.lean:52:17: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19394/20832] Replayed Dyson.Core.Flight.Pair
+warning: Dyson/Core/Flight/Pair.lean:37:5: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19422/20832] Replayed Dyson.Core.Turns.Paths
+warning: Dyson/Core/Turns/Paths.lean:63:41: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [takeM, gate, flag, diagonal_apply, ite_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dyson/Core/Turns/Paths.lean:63:58: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [takeM, gate, flag, diagonal_apply, ← Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19434/20832] Replayed Dyson.Core.Relax.Shift
+warning: Dyson/Core/Relax/Shift.lean:60:14: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sub_sq, sum_add_distrib, sum_sub_distrib, ← Finset.mul_sum, mul_assoc] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [19514/20832] Replayed Dyson.Core.Located.Product
+info: Dyson/Core/Located/Product.lean:40:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Dyson/Core/Located/Product.lean:47:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [19538/20832] Replayed Dyson.Core.Arch.Frozen
+warning: Dyson/Core/Arch/Frozen.lean:81:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Arch/Frozen.lean:81:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19540/20832] Replayed Dyson.Core.Arch.Mesh
+warning: Dyson/Core/Arch/Mesh.lean:101:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Arch/Mesh.lean:101:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19544/20832] Replayed Dyson.Core.Offset.Change
+warning: Dyson/Core/Offset/Change.lean:37:26: This simp argument is unused:
+  ← add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, ← exp_add]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19578/20832] Replayed Dyson.Core.Shelter.Period
+warning: Dyson/Core/Shelter/Period.lean:33:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/Shelter/Period.lean:33:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19588/20832] Replayed Dyson.Core.Shelter.Young
+warning: Dyson/Core/Shelter/Young.lean:25:18: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19612/20832] Replayed Dyson.Core.BoxFlux.Failures
+warning: Dyson/Core/BoxFlux/Failures.lean:40:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Core/BoxFlux/Failures.lean:40:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19704/20832] Replayed Dyson.Core.Revelation.Reduce
+warning: Dyson/Core/Revelation/Reduce.lean:20:65: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19874/20832] Replayed Dyson.Core.Probe.Algebra
+warning: Dyson/Core/Probe/Algebra.lean:114:24: this parameter is redundant, environment already contains `max_def` annotated with `@[grind =]`
+warning: Dyson/Core/Probe/Algebra.lean:114:32: this parameter is redundant, environment already contains `min_def` annotated with `@[grind =]`
+⚠ [19878/20832] Replayed Dyson.Core.Probe.Plan
+warning: Dyson/Core/Probe/Plan.lean:102:39: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19902/20832] Replayed Dyson.Core.Smooth.Accumulate
+warning: Dyson/Core/Smooth/Accumulate.lean:76:35: This simp argument is unused:
+  tendsto_const_nhds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show bracket (inc v A) (fun _ _ => 0) = fun _ => 0 from by funext M; simp [bracket]]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19904/20832] Replayed Dyson.Core.Smooth.One
+warning: Dyson/Core/Smooth/One.lean:39:33: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19926/20832] Replayed Dyson.Core.Tie.Visible
+warning: Dyson/Core/Tie/Visible.lean:95:75: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dyson/Core/Tie/Visible.lean:95:77: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19930/20832] Replayed Dyson.Core.Tie.Gate
+warning: Dyson/Core/Tie/Gate.lean:76:4: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Dyson/Core/Tie/Gate.lean:102:4: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+⚠ [19932/20832] Replayed Dyson.Core.Tie.Present
+warning: Dyson/Core/Tie/Present.lean:52:51: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19934/20832] Replayed Dyson.Core.Tie.Select
+warning: Dyson/Core/Tie/Select.lean:39:44: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19962/20832] Replayed Dyson.Core.Limit.Fare
+warning: Dyson/Core/Limit/Fare.lean:65:46: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19966/20832] Replayed Dyson.Core.Limit.Masked
+warning: Dyson/Core/Limit/Masked.lean:104:16: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [20044/20832] Replayed Dyson.Gas.Trace
+warning: Dyson/Gas/Trace.lean:69:18: This simp argument is unused:
+  swap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [inc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [20080/20832] Replayed Dyson.Gas.Two
+info: Dyson/Gas/Two.lean:45:22: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [20152/20832] Replayed Dyson.Gas.ProductSum
+warning: Dyson/Gas/ProductSum.lean:68:25: Unused tactic linter: `positivity` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [20158/20832] Replayed Dyson.Bloch.Rough
+warning: Dyson/Bloch/Rough.lean:45:0: automatically included section variable(s) unused in theorem `Dyson.Bloch.edge_split`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [20396/20832] Replayed Dyson.Alarm.Many
+warning: Dyson/Alarm/Many.lean:90:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Alarm/Many.lean:94:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dyson/Alarm/Many.lean:90:70: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dyson/Alarm/Many.lean:94:68: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [20416/20832] Replayed Dyson.Ramp.Tower
+warning: Dyson/Ramp/Tower.lean:42:50: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [20420/20832] Replayed Dyson.Ramp.Posts
+warning: Dyson/Ramp/Posts.lean:77:38: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [20424/20832] Replayed Dyson.Link.Share
+warning: Dyson/Link/Share.lean:49:5: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [20428/20832] Replayed Dyson.Link.Walk
+warning: Dyson/Link/Walk.lean:44:29: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Screen.hits, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [20444/20832] Replayed Dyson.Link.Fill
+info: Dyson/Link/Fill.lean:49:2: Try this:
+  [apply] rwa [fill_free _ hx]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+⚠ [20596/20832] Replayed Dyson.Truncate.Select
+warning: Dyson/Truncate/Select.lean:72:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [20620/20832] Replayed Dyson.Pause.Station
+warning: Dyson/Pause/Station.lean:95:25: This simp argument is unused:
+  Energy.look_back ha B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, localSum, Rotation.spin, he, List.reverse_append,
+    List.take_left' (by rw [List.length_reverse, hu] : (r.take m).reverse.length = m)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (20832 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Heisenberg.exchange_clocks, Heisenberg.spontaneous_order, Heisenberg.stationary_clocks, Heisenberg.winding_limit, Heisenberg.bloch_law, Heisenberg.two_tag_scattering, Heisenberg.dyson_stiffness, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 91223 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

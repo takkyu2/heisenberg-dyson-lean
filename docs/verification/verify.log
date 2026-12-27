@@ -1,0 +1,105 @@
+UTC 2026-12-27T15:45:42Z
+jobs 4 LEAN_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Standalone source tree: 1331 files / 5629119 bytes (excludes .lake and .git)
+LICENSE cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+lake-manifest.json 1048f020a53927bc945eb75934fb41767e7949942f3142626594bafdbb5bc18e
+Source SHA256 (Lean, scripts, Lake files, toolchain, comparator) 4f8e89c6e1512de3dc9021427a0a3ea375129d06fcc02e51eb41c7ab6b92f95b
+Lean sources 1293 / 117547 lines / largest (1802, 'Dyson/Scattering/Rows.lean')
+Challenge 298 lines / 16390 bytes
+Question placeholder in Challenge only. Proof graph has none.
+Disjoint build plan: 1292 modules, 11 waves, 21 Lake jobs
+source certificate OK CertU
+source certificate OK CertV
+source certificate OK Rows
+Local pre-existing .olean files: 1292
+build-01-1: lake build +Dyson.Core.Poisson
+build-01-1: 1 modules in 6.94 s, warnings 0
+wave 1 done, 1 modules accounted for
+build-02-1: lake build +Dyson.Thermal.Walk
+build-02-2: lake build +Dyson.Core.Stable.SoftReturn
+build-02-3: lake build Challenge
+build-02-4: lake build +Dyson.Statement
+build-02-1: 26 modules in 5.35 s, warnings 0
+build-02-2: 42 modules in 5.46 s, warnings 0
+build-02-3: 1 modules in 5.25 s, warnings 0
+build-02-4: 1 modules in 5.25 s, warnings 0
+wave 2 done, 71 modules accounted for
+build-03-1: lake build +Dyson.Core.Geometry.TorusBounds
+build-03-2: lake build +Dyson.Core.Stable.Torus
+build-03-1: 55 modules in 4.89 s, warnings 4
+build-03-2: 17 modules in 4.89 s, warnings 0
+wave 3 done, 143 modules accounted for
+build-04-1: lake build +Dyson.Core.Angular +Dyson.Core.Projector +Dyson.Core.Dilute.Positive
+build-04-1: 47 modules in 4.75 s, warnings 8
+wave 4 done, 190 modules accounted for
+build-05-1: lake build +Dyson.Core.Symmetric.Invariant
+build-05-2: lake build +Dyson.Bloch.Field
+build-05-1: 159 modules in 4.97 s, warnings 49
+build-05-2: 52 modules in 4.97 s, warnings 11
+wave 5 done, 401 modules accounted for
+build-06-1: lake build +Dyson.Core.Revelation.Ratiobuild-06-2: lake build +Dyson.Core.Mass.Tail
+
+build-06-1: 66 modules in 5.16 s, warnings 57
+build-06-2: 38 modules in 5.16 s, warnings 57
+wave 6 done, 505 modules accounted for
+build-07-1: lake build +Dyson.Core.Ergodic.Limit
+build-07-2: lake build +Dyson.Core.Shelter.Grid
+build-07-1: 67 modules in 5.17 s, warnings 85
+build-07-2: 72 modules in 5.37 s, warnings 71
+wave 7 done, 644 modules accounted for
+build-08-1: lake build +Dyson.Core.Pointed.Average
+build-08-1: 81 modules in 5.34 s, warnings 101
+wave 8 done, 725 modules accounted for
+build-09-1: lake build +Dyson.Reservoir.Credit
+build-09-2: lake build +Dyson.Core.Dyadic.Moment
+build-09-1: 94 modules in 5.26 s, warnings 108
+build-09-2: 93 modules in 5.66 s, warnings 103
+wave 9 done, 912 modules accounted for
+build-10-1: lake build +Dyson.Core.Limit.Physical
+build-10-2: lake build +Dyson.Stride.Closebuild-10-3: lake build +Dyson.Speed.Expense
+
+build-10-1: 60 modules in 5.48 s, warnings 124
+build-10-2: 33 modules in 5.46 s, warnings 108
+build-10-3: 63 modules in 5.58 s, warnings 108
+wave 10 done, 1068 modules accounted for
+build-11-1: lake build Solution
+build-11-1: 224 modules in 5.03 s, warnings 143
+wave 11 done, 1292 modules accounted for
+Build OK: 59.21 s
+axioms: lake env lean -j1 -DautoImplicit=false Audit.lean
+Audit OK: 38 declarations, 2.09 s
+compare: scripts/compare.sh
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Comparator OK: 285.31 s
+All project .olean sizes and mtimes unchanged since their wave. Source SHA256 unchanged.
+PASS in 346.96 s
+{
+  "elapsed_s": 347.03,
+  "max_single_rss_kib": 3852544,
+  "returncode": 0,
+  "sampled_max_compilers": 1,
+  "sampled_peak_tree_pss_kib": {
+    "build": 3274927,
+    "con-ron": 2189927,
+    "driver": 1735455,
+    "leanchecker": 1498863,
+    "leanexport": 7848737,
+    "sandbox": 1042149
+  },
+  "samples": 115,
+  "samples_by_phase": {
+    "build": 1,
+    "con-ron": 7,
+    "driver": 31,
+    "leanchecker": 58,
+    "leanexport": 16,
+    "sandbox": 2
+  },
+  "skipped_or_exited_pids": 2,
+  "sys_s": 16.26,
+  "user_s": 139.64
+}

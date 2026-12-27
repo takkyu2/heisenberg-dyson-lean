@@ -1,0 +1,26 @@
+{
+  "elapsed_s": 347.03,
+  "max_single_rss_kib": 3852544,
+  "returncode": 0,
+  "sampled_max_compilers": 1,
+  "sampled_peak_tree_pss_kib": {
+    "build": 3274927,
+    "con-ron": 2189927,
+    "driver": 1735455,
+    "leanchecker": 1498863,
+    "leanexport": 7848737,
+    "sandbox": 1042149
+  },
+  "samples": 115,
+  "samples_by_phase": {
+    "build": 1,
+    "con-ron": 7,
+    "driver": 31,
+    "leanchecker": 58,
+    "leanexport": 16,
+    "sandbox": 2
+  },
+  "skipped_or_exited_pids": 2,
+  "sys_s": 16.26,
+  "user_s": 139.64
+}

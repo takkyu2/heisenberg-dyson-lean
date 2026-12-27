@@ -1,0 +1,234 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "The Simple-Cubic Spin-1/2 Heisenberg Ferromagnet: From Bloch's Law to Dyson's Two-Magnon Scattering Factor in the Static Spin Stiffness",
+    "description": "We formally prove spontaneous ferromagnetic order, existence and positivity of the thermodynamic spin winding stiffness, Bloch's low-temperature magnetization expansion through order s^(-5/2), and Dyson's two-magnon scattering expansion of the spin stiffness for the three-dimensional nearest-neighbor spin-1/2 Heisenberg ferromagnet H_L = -t_x sum_{<i,j>} P_{ij} on periodic simple cubic tori Lambda_L = (Z/LZ)^3 across all even side lengths L = 2(n+2) >= 4. Here P_{ij} is the nearest-neighbor spin-exchange operator, M_z = (1/2) sum_i sigma_i^z has magnetic charges +-1/2, seam twists use Pauli matrices sigma^z and sigma^y (charges +-1), beta, t_x > 0, and s = beta t_x is the dimensionless exchange time. The formalization establishes seven theorems in the Heisenberg namespace using only Lean's three standard axioms. (1) exchange_clocks: for every L >= 3 and beta, t_x > 0, the complex longitudinal-twist partition function with seam field exp(h M_z) equals the continuous-time random-interchange cycle sum, the zero-field clock law is normalized with cycle weight 2^(#C), and both zero-field twist responses equal A_L = (beta L)^(-1) E_0[sum_C W_C^2]. (2) spontaneous_order: the thermodynamic pressure p(s, h) = lim_L V^(-1) log Tr exp(s sum P_e + h M_z) exists for all real s, h and its right derivative m(s) = d_{h+}[p(s, h) - p(s, 0)]|_{h=0} exists for all s >= 0; for every sufficiently large fixed s, m(s) > 0, total-spin radius J/V concentrates exponentially around m(s) at rate O(exp(-c L)), deterministic centered box-partition observables obey all-scale and fixed-exponent concentration bounds for all L >= R >= N, and long-cycle mass fractions M_r satisfy exponential lower and upper tails around 2 m(s). (3) stationary_clocks: for every sufficiently large fixed s, cylinder expectations of the zero-field clock law along side n and n! time bins converge to a unique translation-invariant probability measure mu on infinite-lattice bond-bin histories that is ergodic under every sublattice d Z^3 (d >= 1), supports an almost surely bijective one-period permutation p obtained by dyadic refinement, and assigns each vertex non-periodic probability 2 m(s). (4) winding_limit: for every sufficiently large fixed s, the highest-weight longitudinal response B_L vanishes as L -> infinity, and for every beta, t_x > 0 with beta t_x = s the zero-field rescaled winding variance and the ordered transverse seam-field limit agree and are strictly positive: K_infty(beta, t_x) = lim_L (3/2) A_L = lim_{h -> 0+} lim_L R_y(h V) > 0 (with the inner volume limit existing for each h in (0, 1]). (5) bloch_law: letting n(s) = sum_{j>=1} p_{j s}(0) and bond(s) = sum_{j>=1} (p_{j s}(0) - p_{j s}(e_1)) be the simple cubic continuous-time return and bond-difference sums, |1/2 - m(s) - n(s)| <= C s^(-66/25) (with sharper internal exponent 43/16 in Dyson.Bloch.D1_strong) and |1/2 - m(s) - (zeta(3/2)/(4 pi)^(3/2) s^(-3/2) + (3/16) zeta(5/2)/(4 pi)^(3/2) s^(-5/2))| <= C s^(-66/25) as s -> infinity. (6) two_tag_scattering: the punctured-lattice integral 1/D(k) is integrable on (0, pi]^3, the anisotropic Watson parameter x lies in (0, 1), the continuous-time two-label axial occupation time G satisfies 1 + 2 G = Q = 1 + (2/3) I + 4 x / (3(1 - x)), the scattering contribution -Q zeta(5/2) / (2 (4 pi)^(3/2)) is strictly negative, and both Q in [1.64739265821251824292, 1.64739265821251824293] and the full s^(-5/2) spin-stiffness coefficient C_spin = -2(3/16 + Q/4) zeta(5/2) / (4 pi)^(3/2) in [-0.03609781634012143635, -0.03609781634012143634] are certified to width 10^(-20) via kernel-checked integer recurrences and adjoint rational certificates. (7) dyson_stiffness: uniformly over all factorizations beta t_x = s (beta, t_x > 0) for sufficiently large s, K_infty/(2 t_x) = 1 - 2 n(s) - 2 Q bond(s) + O(s^(-13/5)) = 2 m(s) - 2 Q bond(s) + O(s^(-13/5)) = 1 - 2 zeta(3/2)/(4 pi)^(3/2) s^(-3/2) + C_spin s^(-5/2) + O(s^(-13/5)), and the linear combination 2 - K_infty/t_x - 4(1/2 - m(s)) = Q zeta(5/2)/(4 pi)^(3/2) s^(-5/2) + O(s^(-13/5)) directly isolates Q, each with explicit absolute error bound at most s^(-13/5). All seven targets are independently verified by both Lean 4.36.0's default kernel and con-ron (--jobs=2 --verified).",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "The Simple-Cubic Spin-1/2 Heisenberg Ferromagnet: From Bloch's Law to Dyson's Two-Magnon Scattering Factor in the Static Spin Stiffness",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof in Lean 4.36.0 combining: (1) a self-contained fixed-temperature core (Dyson.Core, 809 modules) proving the random-interchange trace representation, rank-one determinant averaging, multiaffine stability and conditional negative dependence, sparse-pin first-return bounds yielding m(s) > 0, all-scale box concentration, total-spin Casimir radius concentration via replica comparison, long-cycle mass tails, unique d Z^3-ergodic infinite-volume stationary clock law with non-periodic density 2 m(s), vanishing highest-weight longitudinal response B_L -> 0, harmonic corrector gradient uniqueness, and positivity/agreement of the two thermodynamic stiffness limits; (2) two-sided Bloch magnetization bounds matching the simple cubic heat-kernel return sum through order s^(-43/16) and asymptotic expansion through s^(-5/2) with remainder O(s^(-66/25)); (3) exact punctured-lattice Green-function resolution of the two-tag axial occupation time giving 1 + 2 G = Q together with kernel-checked integer recurrence and adjoint rational certificates enclosing Q and C_spin to width 10^(-20); and (4) single-bond finite-mesh discretization, half-period cofactor matching, two-tag collision covariance, and dyadic multiscale lag-current bounds establishing Dyson's s^(-5/2) stiffness expansion and direct Q-isolation with absolute remainder <= s^(-13/5). The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "General Theory of Spin-Wave Interactions",
+      "authors": [
+        {
+          "name": "Freeman J. Dyson"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.102.1217",
+      "location": "Physical Review 102, 1217–1230 (1956)",
+      "note": "Foundational work on two-spin-wave scattering in the cubic Heisenberg ferromagnet. All lattice integrals and the two-label occupation identity 1 + 2 G = Q are proved directly from the interchange generator in Lean without external hypotheses."
+    },
+    {
+      "title": "Thermodynamic Behavior of an Ideal Ferromagnet",
+      "authors": [
+        {
+          "name": "Freeman J. Dyson"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.102.1230",
+      "location": "Physical Review 102, 1230–1244 (1956)",
+      "note": "Foundational low-temperature spin-wave expansion of magnetization and free energy in the Heisenberg ferromagnet. No asymptotic or numerical estimate is taken as an axiom."
+    },
+    {
+      "title": "Improved lower bound on the thermodynamic pressure of the spin 1/2 Heisenberg ferromagnet",
+      "authors": [
+        {
+          "name": "Bálint Tóth"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF00739568",
+      "location": "Letters in Mathematical Physics 28, 75–84 (1993)",
+      "note": "Background reference introducing the random-stirring / interchange cycle representation for the spin-1/2 Heisenberg ferromagnet. All finite-volume trace identities here are proved from first principles in Lean."
+    },
+    {
+      "title": "Validity of the spin-wave approximation for the free energy of the Heisenberg ferromagnet",
+      "authors": [
+        {
+          "name": "Michele Correggi"
+        },
+        {
+          "name": "Alessandro Giuliani"
+        },
+        {
+          "name": "Robert Seiringer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-015-2402-0",
+      "location": "Communications in Mathematical Physics 339, 279–307 (2015); arXiv:1312.7873, Theorem 2.1",
+      "note": "Background reference proving the leading low-temperature free-energy asymptotics of the three-dimensional Heisenberg ferromagnet. Spontaneous magnetization and twist curvature derivatives are established independently here."
+    }
+  ],
+  "related_formalizations": [],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, rational certificate generator, verification harness, and technical documentation.",
+        "prompting_notes": "The author specified the three-dimensional spin-1/2 nearest-neighbor Heisenberg ferromagnet, the seven formalization targets (interchange trace representation, spontaneous magnetization and concentration, stationary infinite-volume clocks, agreement and positivity of the two winding-stiffness limits, Bloch magnetization expansion, two-tag scattering identity with 10^(-20) certified intervals, and Dyson spin-stiffness expansion), proof boundaries, and verification constraints (zero sorryAx, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All seven comparison targets in comparator.json (Heisenberg.exchange_clocks, spontaneous_order, stationary_clocks, winding_limit, bloch_law, two_tag_scattering, dyson_stiffness) and their full 1,291-module proof closure in Solution.lean and Dyson/ are proved directly without importing Challenge.lean. Challenge.lean imports only Mathlib and uses a single private statement-only placeholder axiom (private axiom question) projected to the seven Comparator questions; it is absent from Solution.lean and excluded from permitted_axioms. Audit.lean additionally audits 31 intermediate theorems alongside the seven main targets.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Heisenberg.exchange_clocks",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.spontaneous_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.stationary_clocks",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.winding_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.bloch_law",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.two_tag_scattering",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Heisenberg.dyson_stiffness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Finite-volume thermodynamic limits run over all even cubic side lengths side n = 2(n + 2) >= 4 (while exchange_clocks holds for all integer L >= 3 and Concentration holds for all integer L >= R >= N). In the microscopic normalization H_L = -t_x sum_{<i,j>} P_{ij} (each undirected bond counted once in its positive coordinate direction), magnetic charges in M_z = (1/2) sum_i sigma_i^z are +-1/2 whereas longitudinal and transverse Peierls twists Hz and Hy use Pauli matrices sigma^z and sigma^y (charges +-1), so K_infty/(2 t_x) -> 1 as s -> infinity (four times the spin-generator stiffness rho_s = K_infty/4). Although pressure, m, K, and transverse are defined via Mathlib's totalized limUnder and derivWithin, and norm, n, bond, visit, mean, I, x, and G use totalized tsum and Bochner integrals, the seven theorems explicitly prove every required Tendsto, HasDerivWithinAt, HasSum, Summable, and Integrable/IntegrableOn side condition: pressure_limit holds for all real s, h; HasDerivWithinAt for m(s) holds for all s >= 0; (casimir L).IsHermitian holds for all L >= 1 (so the fallback branches of radii and sphere are never taken); Exchange proves HasSum for prior, law, Z, and A; Bloch proves Summable for heat and gap; and TwoTags proves Integrable (1/D) on (0, pi]^3, 0 < x < 1, 0 <= visit a b t <= 1 for a != b and t >= 0, and IntegrableOn for the two-tag axial occupation integrand on (0, infinity). Likewise, curvature uses Mathlib's totalized iteratedDeriv 2, and Exchange/Winding prove genuine finite-volume trace identities and thermodynamic limits. All low-temperature thresholds in s = beta t_x are existential (Filter.Eventually atTop) without claiming an explicit numerical critical temperature or minimum s; in DysonSeries, the threshold in s is uniform across all positive factorizations beta t_x = s. In Clocks, cylinder convergence uses q = n! equal time bins so every fixed bin denominator eventually divides q, and the lifted bijection p is constructed via dyadic refinement (q = 2^n); uniqueness of the harmonic corrector in the proof of Winding concerns gradients tested against bounded local one-step observables rather than potential values up to additive constants. Out of scope and not claimed are individual integer cycle-length / equal-length pair asymptotics (Eq. (10)), contour phases, conditional Gaussian winding distributions, the uncolored M = 1 interchange process, critical temperatures, classification of all infinite-volume Gibbs states, and higher asymptotic orders beyond s^(-5/2)."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified directly on this standalone tree on a Linux x86-64 host on 2026-12-27 UTC via scripts/verify.sh (1,292 buildable modules in 11 disjoint waves, Audit.lean on 38 declarations, scripts/moments.py --check, and PalomarSubmission static audit) and scripts/compare.sh (Lake Comparator inside bubblewrap with both con-ron --jobs=2 --verified accepting 91,223 exported declarations and Lean 4.36.0's default kernel accepting all seven targets in 285.31 s; total verify.sh 346.96 s, peak sampled process-tree PSS 7.49 GiB, single-process max RSS 3.67 GiB). These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Heisenberg.exchange_clocks",
+      "Heisenberg.spontaneous_order",
+      "Heisenberg.stationary_clocks",
+      "Heisenberg.winding_limit",
+      "Heisenberg.bloch_law",
+      "Heisenberg.two_tag_scattering",
+      "Heisenberg.dyson_stiffness"
+    ]
+  }
+}
